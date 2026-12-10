@@ -322,6 +322,19 @@ robust SEs, PCA, clustering, reliability, ROC, survival, power and bootstrap, an
 against scipy/statsmodels. When matplotlib is absent, `figures.py` emits a precise figure
 specification instead of failing.
 
+## Topics
+
+The repository's GitHub topics, kept identical to **About → Topics** on GitHub:
+
+| Group | Topics |
+|---|---|
+| Positioning | `insight` `data-analysis` `statistical-analysis` `statistics` `research` `research-tools` `skill` `agent-skill` |
+| Ecosystem | `deepseek` `deepseek-harness` `python` |
+| Capabilities | `causal-inference` `data-science` `data-visualization` `reproducibility` `reproducible-research` |
+| Methods with a reference file of their own | `apa` `psychometrics` `multilevel-models` `survival-analysis` |
+
+If you change the topics on GitHub, change this table in the same commit.
+
 ## Licence
 
 MIT — see [LICENSE](LICENSE).

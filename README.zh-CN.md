@@ -303,6 +303,19 @@ Benjamini-Hochberg FDR。原始显著与校正后显著之间的落差本身也�
 功效与 bootstrap，并且已对照 scipy/statsmodels 验证。没有 matplotlib 时，`figures.py` 会输出
 一份精确的图表规格说明，而不是失败。
 
+## 标签
+
+本仓库的 GitHub topics，与 GitHub 上的 **About → Topics** 保持一致：
+
+| 分组 | 标签 |
+|---|---|
+| 定位 | `insight` `data-analysis` `statistical-analysis` `statistics` `research` `research-tools` `skill` `agent-skill` |
+| 生态 | `deepseek` `deepseek-harness` `python` |
+| 能力 | `causal-inference` `data-science` `data-visualization` `reproducibility` `reproducible-research` |
+| 有独立参考文档的方法 | `apa` `psychometrics` `multilevel-models` `survival-analysis` |
+
+如果改了 GitHub 上的 topics，请在同一次提交里同步这张表。
+
 ## 许可证
 
 MIT —— 见 [LICENSE](LICENSE)。
