@@ -1,5 +1,5 @@
 ---
-name: ariadne
+name: deep-insight
 description: >
   Use when a user brings tabular data and wants it understood, analysed, modelled, written
   up or taken further, or hands over an analysis to be audited: profiling, association
@@ -9,13 +9,13 @@ description: >
   plan, execution with a ledger, and conclusions that trace to evidence. Triggers include
   "analyse this", "what does this show", "run the statistics", "which variables matter",
   "is this significant", "what next", "give me ideas", "brainstorm", "turn this into a
-  plan", "design the study", "make the figures", 帮我分析, 这个数据能看出什么, or a named
-  method (regression, ANOVA, SEM, HLM, survival, meta-analysis, mediation, ROC,
+  plan", "design the study", "make the figures", 帮我分析, 深度分析一下, 这个数据能看出什么,
+  or a named method (regression, ANOVA, SEM, HLM, survival, meta-analysis, mediation, ROC,
   clustering) even when the user never says "analysis". Also for retention, churn and
   KPI-drop questions on business data.
 ---
 
-# Ariadne — Data Analysis & Research Studio
+# Deep Insight · 洞见
 
 A complete analysis capability for one dataset: from "what is in this file" to a report a
 reviewer can accept, with every number traceable and every claim labelled by its status.

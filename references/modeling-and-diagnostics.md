@@ -217,4 +217,4 @@ A coefficient table without items 5-7 is a computation, not an analysis.
 > present (BP p = .0xx), so we report HC3 robust standard errors; coefficient estimates are
 > unchanged.] Associations are reported as [B / OR] with 95% confidence intervals and should
 > be read as conditional associations. All analyses were run in Python 3.x with the
-> `ariadne` scripts; the analysis log and finding ledger accompany this report.
+> `deep-insight` scripts; the analysis log and finding ledger accompany this report.

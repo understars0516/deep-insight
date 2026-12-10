@@ -64,8 +64,8 @@
 
 ## Filesystem and console
 
-- Output location: `C:\Users\NiSl\Downloads\skills\ariadne` — writable
+- Output location: `C:\Users\NiSl\Downloads\skills\deep-insight` — writable
 - Temp directory writable: yes
-- Free space: 101.4 GB
+- Free space: 89.3 GB
 - Console encoding: utf-8
 - Scripts found: 15

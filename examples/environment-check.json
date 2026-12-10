@@ -173,7 +173,7 @@
     "temp_writable": true,
     "output_writable": true,
     "output_dir": null,
-    "free_gb": 101.4
+    "free_gb": 89.3
   },
   "console": {
     "stdout_encoding": "utf-8",
@@ -181,7 +181,7 @@
     "note": ""
   },
   "scripts": {
-    "directory": "C:\\Users\\NiSl\\Downloads\\skills\\ariadne\\scripts",
+    "directory": "C:\\Users\\NiSl\\Downloads\\skills\\deep-insight\\scripts",
     "n_scripts": 15,
     "missing": [],
     "complete": true

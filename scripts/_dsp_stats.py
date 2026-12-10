@@ -1,4 +1,4 @@
-"""Dependency-light statistical engine for the ariadne skill.
+"""Dependency-light statistical engine for the deep-insight skill.
 
 Why this file exists
 --------------------

@@ -1,5 +1,5 @@
 {
-  "skill_name": "ariadne",
+  "skill_name": "deep-insight",
   "notes": "Test prompts for the evaluation loop. Each prompt is what a real user would type. The baseline for comparison is a fresh agent given the same prompt with no skill. Run with-skill and without-skill in the same round, grade each run against that eval's assertions, and read the transcripts -- the failure mode to watch for is an agent that answers the question competently but skips profiling, effect sizes, multiplicity or the diagnostic gate.",
   "evals": [
     {

@@ -62,8 +62,8 @@ python -m pip install -r requirements-optional.txt   # for full capability
 ### conda
 
 ```bash
-conda create -n ariadne python=3.12 pandas numpy matplotlib openpyxl -y
-conda activate ariadne
+conda create -n deep-insight python=3.12 pandas numpy matplotlib openpyxl -y
+conda activate deep-insight
 ```
 
 ### uv (fast, lockfile-friendly)
@@ -148,7 +148,7 @@ flags. That is the difference between "an analysis was run" and "this analysis c
 
 For a paper, the methods section should name the versions:
 
-> Analyses were run in Python 3.12.14 with pandas 3.0.1 and numpy 2.3.5 using the `ariadne`
+> Analyses were run in Python 3.12.14 with pandas 3.0.1 and numpy 2.3.5 using the `deep-insight`
 > analysis scripts; the statistical routines are implemented in the skill's own engine and were
 > validated against scipy 1.16.2 and statsmodels 0.14.1.
 

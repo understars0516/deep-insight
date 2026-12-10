@@ -74,7 +74,7 @@ if applicable.]
 
 **Multiplicity.** [Family, correction, and which findings are protected by it.]
 
-**Software.** [Python version; the `ariadne` scripts; the manifest hash.]
+**Software.** [Python version; the `deep-insight` scripts; the manifest hash.]
 
 **Deviations from the plan.** [If any: what changed, when, why. "None" is a valid answer only
 if the plan exists.]

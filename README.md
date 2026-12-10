@@ -1,4 +1,4 @@
-# Ariadne — Data Analysis & Research Studio
+# Deep Insight · 洞见
 
 > **English** | [中文](README.zh-CN.md)
 
@@ -6,10 +6,13 @@ A complete, research-grade analysis capability for tabular data — from "what i
 to a report a reviewer can accept, and then from "what should we ask next?" to a conclusion
 that traces to evidence.
 
-> **Why "Ariadne"?** In the myth she gives Theseus the thread that guides him through the
-> labyrinth and back out. That is the job here: the data is the labyrinth, and the skill holds
-> the thread — profile, extract, model, ideate, plan, execute, conclude — with a gate at each
-> turn so the thread cannot be lost.
+> **Why "Deep Insight"?** Because the deliverable is not a chart or a p-value: it is the moment
+> the data stops being opaque. Insight is what remains once every finding carries a status, every
+> number traces to an artifact, and the diagnostics were allowed to change what gets reported.
+>
+> The repo began as *Ariadne* — the thread out of the labyrinth — and the thread is still here:
+> profile, extract, model, ideate, plan, execute, conclude, with a gate at each turn so it cannot
+> be lost.
 
 Two halves:
 
@@ -71,13 +74,13 @@ Clone it (or copy the folder) into a skills directory your agent scans:
 
 ```bash
 # user level (DeepSeek Harness profile), available in every session
-git clone https://github.com/understars0516/ariadne.git "$DSH_HOME/skills/ariadne"
+git clone https://github.com/understars0516/deep-insight.git "$DSH_HOME/skills/deep-insight"
 
 # project level, available to sessions started in that project
-git clone https://github.com/understars0516/ariadne.git .dsh/skills/ariadne
+git clone https://github.com/understars0516/deep-insight.git .dsh/skills/deep-insight
 
 # no git on the machine? copy the folder instead
-cp -r ariadne "$DSH_HOME/skills/"
+cp -r deep-insight "$DSH_HOME/skills/"
 ```
 
 The skill is a plain folder of Markdown, Python and templates: it needs no build step and no

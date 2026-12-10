@@ -1,4 +1,4 @@
-# Ariadne — 数据分析与研究工作室
+# Deep Insight · 洞见
 
 > [English](README.md) | **中文**
 >
@@ -7,10 +7,12 @@
 一套面向表格数据的完整、研究级分析能力：从"这个文件里有什么"，一直走到审稿人能接受
 的报告；再从"接下来该问什么"，走到每一条都能追溯到证据的结论。
 
-> **为什么叫 Ariadne？** 神话里，她给忒修斯一根线，引他走出迷宫。这里做的事情一样：数据是
-> 迷宫，这个 skill 手里握着那根线——画像（profile）、提取（extract）、建模（model）、
-> 提出想法（ideate）、制定计划（plan）、执行（execute）、下结论（conclude）——每个转角
-> 都有一个关卡，线因此不会断。
+> **为什么叫 Deep Insight？** 因为交付的不是一张图、一个 p 值，而是数据不再晦涩的那个时刻。
+> 所谓「洞见」，是当每条发现都带着状态、每个数字都能追到产物文件、并且诊断真的改变了报告
+> 之后，剩下的东西。
+>
+> 仓库最初叫 *Ariadne*——走出迷宫的那根线；线还在：画像、提取、建模、提出想法、计划、执行、
+> 结论，每个转角都有个关卡，所以线不会断。
 
 前后两半：
 
@@ -66,13 +68,13 @@ Agent：[按台账执行，并用已知答案校验逐步验证，关卡通过] 
 
 ```bash
 # 用户级（DeepSeek Harness profile），所有会话都可用
-git clone https://github.com/understars0516/ariadne.git "$DSH_HOME/skills/ariadne"
+git clone https://github.com/understars0516/deep-insight.git "$DSH_HOME/skills/deep-insight"
 
 # 项目级，只有在该项目里启动的会话可用
-git clone https://github.com/understars0516/ariadne.git .dsh/skills/ariadne
+git clone https://github.com/understars0516/deep-insight.git .dsh/skills/deep-insight
 
 # 机器上没有 git？直接复制文件夹
-cp -r ariadne "$DSH_HOME/skills/"
+cp -r deep-insight "$DSH_HOME/skills/"
 ```
 
 这个 skill 就是一堆 Markdown、Python 和模板：不需要构建步骤，也不需要在 profile 里注册包。

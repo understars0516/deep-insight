@@ -188,7 +188,7 @@ def check_filesystem(output_dir: str | None) -> dict:
     target = Path(output_dir) if output_dir else Path.cwd()
     try:
         target.mkdir(parents=True, exist_ok=True)
-        probe = target / ".ariadne_write_probe"
+        probe = target / ".deep-insight_write_probe"
         probe.write_text("ok", encoding="utf-8")
         probe.unlink()
         result["output_writable"] = True
